@@ -1,0 +1,24 @@
+{
+  "name": "ia-ide-backend",
+  "version": "1.0.0",
+  "description": "Backend para IA IDE con soporte completo de sistema de archivos, Git y GitHub OAuth",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": ["ide", "ai", "git", "github", "oauth"],
+  "author": "VictorEscalfoni",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express-session": "^1.17.3",
+    "passport": "^0.7.0",
+    "passport-github2": "^0.1.12"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
